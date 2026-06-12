@@ -1,0 +1,5 @@
+SOLUTION EXPECTATIONS
+
+A conversational Al interface that collects applicant data, validates inputs, and generates instant loan eligibility feedback with explanations. Features include integration with credit APIs and policy databases, multi-turn dialogue, and fallback handling. The generative Al interprets eligibility criteria and produces user-friendly responses. Success metrics include 90% eligibility assessment accuracy and reduced pre-screening time. Demonstrations include live applicant interactions and backend validations. Documentation covers usage and integration.
+
+Feel free to explore creative solutions that align with the problem context and objectives.
