@@ -1,0 +1,5 @@
+Data Considerations:
+
+Requires access to credit scoring APIs, bank loan policy rules, and applicant data inputs. Data quality and privacy compliance are critical, including adherence to financial regulations. Synthetic applicant data can be generated for testing. Preprocessing involves data validation and normalization.
+
+Consider using synthetic or anonymized data where appropriate. Ensure data quality and relevance to the problem context.
